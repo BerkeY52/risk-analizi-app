@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Sanal ortam
+.venv/
+venv/
+
+# IDE dosyaları
+.vscode/
+.idea/
+
+# Streamlit & gizli dosyalar
+.streamlit/credentials.toml
+.streamlit/secrets.toml
+.streamlit/machine_id_v4
+
+# Çalışma çıktıları / geçici dosyalar
+*.xlsx
+*.csv
+*.tmp
+.DS_Store
